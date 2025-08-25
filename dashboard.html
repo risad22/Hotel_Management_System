@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Comfort for You — User Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">🏨 Comfort for You</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="dashboard.html">User Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+
+  <section class="container" style="padding:28px 0">
+    <h2>Your Dashboard</h2>
+    <div class="notice" id="dash-greeting">Welcome back!</div>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin:16px 0">
+      <a class="btn" href="booking.html">New Booking</a>
+      <button class="btn alt" id="btn-refresh-bookings">Refresh</button>
+      <button class="btn warn" id="btn-logout">Logout</button>
+    </div>
+    <table class="table" id="user-bookings">
+      <thead>
+        <tr><th>Booking ID</th><th>Dates</th><th>Guests</th><th>Room</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="notice" id="no-bookings" style="display:none">No bookings yet.</div>
+  </section>
+  
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Comfort for You — All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

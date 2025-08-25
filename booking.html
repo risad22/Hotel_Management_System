@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Comfort for You — Booking</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">🏨 Comfort for You</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="dashboard.html">User Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+
+  <section class="container" style="padding:28px 0">
+    <h2>Booking Form</h2>
+    <form id="booking-form" class="card">
+      <div class="form-row">
+        <div><label>Full Name</label><input name="name" required placeholder="John Doe"></div>
+        <div><label>Email</label><input type="email" name="email" required placeholder="john@mail.com"></div>
+      </div>
+      <div class="form-row">
+        <div><label>Phone</label><input name="phone" required placeholder="+8801XXXXXXXXX"></div>
+        <div><label>Guests</label>
+          <select name="guests" required><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div><label>Check-in</label><input type="date" name="checkin" required></div>
+        <div><label>Check-out</label><input type="date" name="checkout" required></div>
+      </div>
+      <div class="form-row">
+        <div><label>Room Type</label>
+          <select name="roomType" required>
+            <option value="standard">Standard</option>
+            <option value="deluxe">Deluxe</option>
+            <option value="suite">Suite</option>
+          </select>
+        </div>
+        <div><label>Special Requests</label><input name="notes" placeholder="Near elevator, late check-in..."></div>
+      </div>
+      <button class="btn" type="submit">Confirm Booking</button>
+      <p id="booking-msg" style="margin-top:10px"></p>
+    </form>
+  </section>
+  
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Comfort for You — All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

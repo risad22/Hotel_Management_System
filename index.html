@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Comfort for You — Home</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">🏨 Comfort for You</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="dashboard.html">User Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+
+  <section class="hero">
+    <div class="container content">
+      <div>
+        <span class="badge">Welcome to Comfort for You</span>
+        <h1>Colorful comfort. Seamless bookings.</h1>
+        <p>Premium rooms, flexible bookings, and a delightful experience in every detail.</p>
+        <div style="display:flex;gap:12px;margin-top:10px">
+          <a class="btn" href="rooms.html">Explore Rooms</a>
+          <a class="btn alt" href="booking.html">Book Now</a>
+        </div>
+        <div class="tags" style="margin-top:16px">
+          <span class="tag">Free Wi‑Fi</span><span class="tag">24/7 Support</span>
+          <span class="tag">Airport Pickup</span><span class="tag">Breakfast</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Quick Booking</h3>
+        <form id="quick-booking">
+          <div class="form-row">
+            <div><label>Check-in</label><input type="date" name="checkin" required></div>
+            <div><label>Check-out</label><input type="date" name="checkout" required></div>
+          </div>
+          <div class="form-row">
+            <div><label>Guests</label>
+              <select name="guests" required><option>1</option><option>2</option><option>3</option><option>4</option></select>
+            </div>
+            <div><label>Room Type</label>
+              <select name="roomType" required>
+                <option value="standard">Standard</option>
+                <option value="deluxe">Deluxe</option>
+                <option value="suite">Suite</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn" type="submit">Search Availability</button>
+        </form>
+        <p id="quick-msg" style="margin-top:10px"></p>
+      </div>
+    </div>
+  </section>
+  
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Comfort for You — All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

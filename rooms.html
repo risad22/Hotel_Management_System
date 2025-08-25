@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Comfort for You — Rooms</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">🏨 Comfort for You</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="dashboard.html">User Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+
+<section class="container" style="padding:28px 0">
+  <h2>Room Listings</h2>
+  <p>Browse our colorful collection of rooms and suites. Filter by price (shown in BDT), capacity, or amenities.</p>
+
+  <div class="card" style="margin:16px 0">
+    <div class="form-row">
+      <div>
+        <label for="filter-price">Max Price (BDT)</label>
+        <input type="number" id="filter-price" placeholder="e.g. 5000 (BDT)"/>
+      </div>
+      <div>
+        <label for="filter-guests">Min Guests</label>
+        <input type="number" id="filter-guests" placeholder="e.g. 2"/>
+      </div>
+    </div>
+    <div class="form-row">
+      <div>
+        <label for="filter-amenity">Amenity</label>
+        <select id="filter-amenity">
+          <option value="">Any</option>
+          <option value="wifi">Wi-Fi</option>
+          <option value="ac">Air Conditioning</option>
+          <option value="breakfast">Breakfast</option>
+          <option value="tv">Smart TV</option>
+        </select>
+      </div>
+      <div style="display:flex;align-items:flex-end;gap:10px">
+        <button class="btn" id="apply-filters">Apply Filters</button>
+        <button class="btn warn" id="reset-filters">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid cols-3" id="rooms-grid"></div>
+  <div class="notice" id="rooms-empty" style="display:none">No rooms match your filters.</div>
+</section>
+  
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Comfort for You — All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

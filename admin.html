@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Comfort for You — Admin</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">🏨 Comfort for You</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="dashboard.html">User Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+
+  <section class="container" style="padding:28px 0">
+    <h2>Admin Dashboard</h2>
+    <div class="notice">Manage rooms, view bookings, and oversee users.</div>
+
+    <h3 style="margin-top:20px">Rooms</h3>
+    <div style="display:flex; gap:12px; margin:10px 0">
+      <button class="btn" id="admin-add-room">Add Room</button>
+      <button class="btn alt" id="admin-refresh-rooms">Refresh</button>
+    </div>
+    <table class="table" id="admin-rooms">
+      <thead><tr><th>ID</th><th>Name</th><th>Type</th><th>Price</th><th>Capacity</th><th>Amenities</th><th>Actions</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <h3 style="margin-top:26px">Recent Bookings</h3>
+    <table class="table" id="admin-bookings">
+      <thead><tr><th>ID</th><th>User</th><th>Dates</th><th>Guests</th><th>Room</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Comfort for You — All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
